@@ -1,6 +1,6 @@
 # SIG Agenda UFLA
 
-App **100% local** (sem nuvem, sem servidor, sem custo) que transforma o horário do SIG da UFLA em eventos de agenda: disciplina, código, turma, local e horário, respeitando o calendário letivo. Evolução do repositório `https://github.com/joseabrantesjr/SIG-to-GoogleCalendar`, fork do repositorio : https://github.com/eduflm/SIG-to-GoogleCalendar.
+App **100% local** (sem nuvem, sem servidor, sem custo) que transforma o horário do SIG da UFLA em eventos de agenda: disciplina, código, turma, local e horário, respeitando o calendário letivo. Evolução do repositório https://github.com/joseabrantesjr/SIG-to-GoogleCalendar, fork do repositorio : https://github.com/eduflm/SIG-to-GoogleCalendar.
 
 ## Como usar (aluno)
 Requer Python 3.9 ou mais novo (macOS 12 traz 3.9 com as Ferramentas de Linha de Comando; ou instale o do python.org).
