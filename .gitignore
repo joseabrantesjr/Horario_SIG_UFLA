@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.db
+*.db.bak
+.env
+data.config
+dist/
+build/
+*.egg-info/
+backups/

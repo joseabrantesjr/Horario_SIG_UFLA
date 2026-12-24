@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sigagenda"
+version = "0.1.0"
+description = "Gera eventos de agenda (ICS/CSV/Google/CalDAV) a partir do horario do SIG da UFLA, 100% local."
+requires-python = ">=3.9"
+license = {text = "MIT"}
+dependencies = ["beautifulsoup4>=4.9", "requests>=2.25", "tzdata; platform_system == 'Windows'", "backports.zoneinfo; python_version < '3.9'"]
+
+[project.optional-dependencies]
+google = ["google-api-python-client", "google-auth-oauthlib", "keyring"]
+caldav = ["caldav"]
+mobile = ["qrcode"]
+dev = ["pytest", "ruff"]
+
+[project.scripts]
+sigagenda = "sigagenda.__main__:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+"sigagenda.calendar_ufla" = ["data/*.json"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 110

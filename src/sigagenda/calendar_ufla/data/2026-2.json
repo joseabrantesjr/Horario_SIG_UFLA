@@ -1,0 +1,36 @@
+{
+  "term_id": "2026-2",
+  "start": "2026-08-10",
+  "end": "2026-12-19",
+  "holidays": [
+    {
+      "date": "2026-09-07",
+      "name": "Independência do Brasil",
+      "type": "nacional"
+    },
+    {
+      "date": "2026-10-12",
+      "name": "Nossa Senhora Aparecida",
+      "type": "nacional"
+    },
+    {
+      "date": "2026-11-02",
+      "name": "Finados",
+      "type": "nacional"
+    },
+    {
+      "date": "2026-11-15",
+      "name": "Proclamação da República",
+      "type": "nacional"
+    },
+    {
+      "date": "2026-11-20",
+      "name": "Consciência Negra",
+      "type": "nacional"
+    }
+  ],
+  "no_class_days": [],
+  "source_url": "https://prograd.ufla.br/calendario-cronograma",
+  "source_version": "Calendário Letivo e Cronograma Acadêmico 2026, versão 6 (atualizado em 27/10/2026), Res. CEPE 179/2025",
+  "notes": "Início 10/8 e término 19/12/2026 conferidos no PDF da PROGRAD. Feriados nacionais incluídos por data legal; dias sem aula específicos (ex.: Trilhas docentes) NÃO estão listados: confira o PDF e use a edição manual."
+}
