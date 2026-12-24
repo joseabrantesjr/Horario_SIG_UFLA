@@ -2,17 +2,12 @@
 
 Transforma o horário do SIG da UFLA em eventos de agenda (`.ics` / `.csv`) **direto no navegador**, hospedado no GitHub Pages. O Python do projeto original roda no cliente via [Pyodide](https://pyodide.org) (WebAssembly): não há servidor, banco nem custo, e o arquivo do horário nunca sai do dispositivo do aluno.
 
-Evolução de [`Horario_SIG_UFLA`](https://github.com/joseabrantesjr/Horario_SIG_UFLA) (app local WSGI) → versão estática para Pages.
+Evolução de [`SIG-to-GoogleCalendar`](https://github.com/joseabrantesjr/SIG-to-GoogleCalendar) (app local WSGI) → versão estática para Pages.
 
 ## Como usar (aluno)
 1. No SIG, abra *Horário* e salve a página (Ctrl+S / ⌘+S, "somente HTML").
-2. Abra o site, envie o arquivo (ou cole o HTML), confira disciplinas, escolha o período, edite eventos e baixe o `.ics`.
+2. Abra o site, envie o arquivo (ou cole o HTML), confira disciplinas, escolha o período, edite eventos e baixe o `.ics` ou `.csv`.
 3. Importe em uma **agenda nova** (assim dá para desfazer apagando a agenda inteira).
-
-## Publicar no GitHub Pages
-**Opção A – GitHub Actions (recomendada):** *Settings → Pages → Source: GitHub Actions*. O workflow `.github/workflows/pages.yml` roda os testes, gera `docs/sigagenda.zip` e publica.
-
-**Opção B – pasta `/docs`:** rode `python tools/build_web.py`, faça commit de `docs/` e escolha *Settings → Pages → Deploy from a branch → `main` / `/docs`*. Sempre rode o build antes do commit quando mudar algo em `src/`.
 
 ## Desenvolvimento
 ```bash
