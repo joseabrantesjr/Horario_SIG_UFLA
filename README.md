@@ -1,4 +1,4 @@
-# SIG Agenda UFLA (web)
+# Horário SIG UFLA (web)
 
 Transforma o horário do SIG da UFLA em eventos de agenda (`.ics` / `.csv`) **direto no navegador**, hospedado no GitHub Pages. O Python do projeto original roda no cliente via [Pyodide](https://pyodide.org) (WebAssembly): não há servidor, banco nem custo, e o arquivo do horário nunca sai do dispositivo do aluno.
 
