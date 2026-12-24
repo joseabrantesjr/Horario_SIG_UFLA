@@ -39,7 +39,7 @@ def _dt(day: str, hhmm: str) -> str:
 def build_ics(occs: Sequence[Occurrence], batch_id: str, alarm_min: Optional[int] = None,
               now: Optional[datetime] = None, name: str = "Horário UFLA") -> str:
     stamp = (now or datetime.now(timezone.utc)).strftime("%Y%m%dT%H%M%SZ")
-    lines = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//SIG Agenda UFLA//PT-BR//", "CALSCALE:GREGORIAN",
+    lines = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Horario SIG UFLA//PT-BR//", "CALSCALE:GREGORIAN",
              f"X-WR-CALNAME:{esc(name)}", f"X-WR-TIMEZONE:{TZID}", *VTIMEZONE]
     for o in occs:
         if o.deleted:

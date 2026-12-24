@@ -37,7 +37,7 @@ def make_description(slot: ClassSlot, term: Term) -> str:
     if slot.room:
         lines.append(f"Local: {slot.room}")
     lines.append(f"Período letivo: {term.term_id}")
-    lines.append("Gerado pelo SIG Agenda UFLA (web)")
+    lines.append("Gerado pelo Horario SIG UFLA)")
     return "\n".join(lines)
 
 

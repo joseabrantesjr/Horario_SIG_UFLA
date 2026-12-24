@@ -1,4 +1,4 @@
-// SIG Agenda UFLA (web). Interface em JS; regras de negocio em Python (Pyodide): sigagenda.api
+// Horario SIG UFLA (web). Interface em JS; regras de negocio em Python (Pyodide): sigagenda.api
 const $ = (s, el = document) => el.querySelector(s);
 const DOW = ["dom", "seg", "ter", "qua", "qui", "sex", "sáb"];
 const WEEK_PT = ["Segunda", "Terça", "Quarta", "Quinta", "Sexta", "Sábado", "Domingo"];
