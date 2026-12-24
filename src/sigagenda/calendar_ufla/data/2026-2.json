@@ -3,31 +3,11 @@
   "start": "2026-08-10",
   "end": "2026-12-19",
   "holidays": [
-    {
-      "date": "2026-09-07",
-      "name": "Independência do Brasil",
-      "type": "nacional"
-    },
-    {
-      "date": "2026-10-12",
-      "name": "Nossa Senhora Aparecida",
-      "type": "nacional"
-    },
-    {
-      "date": "2026-11-02",
-      "name": "Finados",
-      "type": "nacional"
-    },
-    {
-      "date": "2026-11-15",
-      "name": "Proclamação da República",
-      "type": "nacional"
-    },
-    {
-      "date": "2026-11-20",
-      "name": "Consciência Negra",
-      "type": "nacional"
-    }
+    {"date": "2026-09-07", "name": "Independência do Brasil", "type": "nacional"},
+    {"date": "2026-10-12", "name": "Nossa Senhora Aparecida", "type": "nacional"},
+    {"date": "2026-11-02", "name": "Finados", "type": "nacional"},
+    {"date": "2026-11-15", "name": "Proclamação da República", "type": "nacional"},
+    {"date": "2026-11-20", "name": "Consciência Negra", "type": "nacional"}
   ],
   "no_class_days": [],
   "source_url": "https://prograd.ufla.br/calendario-cronograma",

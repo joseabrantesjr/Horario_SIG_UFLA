@@ -1,12 +1,15 @@
-"""CSV no formato de importacao do Google Agenda (F4-E7)."""
+"""CSV no formato de importacao do Google Agenda."""
 from __future__ import annotations
+
 import csv
 import io
 from datetime import datetime
+from typing import Sequence
 
-from .base import Provider, Result
+from ..domain.models import Occurrence
 
-HEADER = ["Subject", "Start Date", "Start Time", "End Date", "End Time", "All Day Event", "Description", "Location", "Private"]
+HEADER = ["Subject", "Start Date", "Start Time", "End Date", "End Time", "All Day Event",
+          "Description", "Location", "Private"]
 
 
 def _d(iso: str) -> str:
@@ -14,19 +17,16 @@ def _d(iso: str) -> str:
 
 
 def _t(hhmm: str) -> str:
-    t = datetime.strptime(hhmm, "%H:%M")
-    return t.strftime("%I:%M %p").lstrip("0")
+    return datetime.strptime(hhmm, "%H:%M").strftime("%I:%M %p").lstrip("0")
 
 
-class CsvGoogleProvider(Provider):
-    name = "csv"
-
-    def export(self, batch_id, occs) -> Result:
-        buf = io.StringIO(newline="")
-        w = csv.writer(buf, lineterminator="\r\n")
-        w.writerow(HEADER)
-        for o in occs:
-            w.writerow([o.title, _d(o.date), _t(o.start), _d(o.date), _t(o.end), "False",
-                        o.description.replace("\n", " | "), o.room, "False"])
-        return Result(True, len(occs), payload=buf.getvalue().encode("utf-8"), filename="horario-ufla.csv",
-                      mimetype="text/csv; charset=utf-8")
+def build_csv(occs: Sequence[Occurrence]) -> str:
+    buf = io.StringIO(newline="")
+    w = csv.writer(buf, lineterminator="\r\n")
+    w.writerow(HEADER)
+    for o in occs:
+        if o.deleted:
+            continue
+        w.writerow([o.title, _d(o.date), _t(o.start), _d(o.date), _t(o.end), "False",
+                    o.description.replace("\n", " | "), o.room, "False"])
+    return buf.getvalue()

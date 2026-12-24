@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SIG Agenda UFLA – horário do SIG para sua agenda</title>
+  <meta name="description" content="Transforme o horário do SIG da UFLA em eventos de agenda (.ics/.csv). 100% no navegador: seus dados não saem do seu dispositivo.">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%93%85%3C/text%3E%3C/svg%3E">
+  <!-- Versao do Pyodide: altere aqui se quiser atualizar -->
+  <script src="https://cdn.jsdelivr.net/pyodide/v0.29.3/full/pyodide.js" defer></script>
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <header class="top">
+    <div class="wrap">
+      <h1>📅 SIG Agenda UFLA</h1>
+      <p class="sub">Do horário do SIG para a sua agenda, em 5 passos. <strong>Tudo roda no seu navegador</strong>: o arquivo do horário não é enviado a nenhum servidor.</p>
+    </div>
+  </header>
+
+  <nav class="wrap" aria-label="Passos"><ol id="steps" class="steps"></ol></nav>
+
+  <main class="wrap">
+    <div id="status" class="status" role="status" aria-live="polite">Carregando o motor Python (Pyodide)… na primeira visita isso leva alguns segundos.</div>
+    <noscript><p class="error">Este app precisa de JavaScript habilitado.</p></noscript>
+    <section id="panel" aria-live="polite"></section>
+  </main>
+
+  <footer class="wrap foot">
+    <p>Projeto não oficial, sem vínculo com a UFLA. Calendário letivo transcrito dos PDFs da <a href="https://prograd.ufla.br/calendario-cronograma" target="_blank" rel="noopener">PROGRAD</a>: confira sempre feriados e dias sem aula específicos na etapa 4.</p>
+    <p><a href="https://github.com/joseabrantesjr/Horario_SIG_UFLA" target="_blank" rel="noopener">Código no GitHub</a> · <span id="ver"></span></p>
+  </footer>
+</body>
+</html>

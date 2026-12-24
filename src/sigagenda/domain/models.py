@@ -1,4 +1,6 @@
+"""Modelos de dominio (sem dependencias externas)."""
 from __future__ import annotations
+
 from dataclasses import dataclass, field
 from datetime import date
 from typing import Dict, Optional
@@ -37,12 +39,12 @@ class Term:
 class Occurrence:
     uid: str
     title: str
-    date: str  # ISO
+    date: str  # ISO AAAA-MM-DD
     start: str
     end: str
     room: str = ""
     description: str = ""
-    slot_id: Optional[int] = None
+    code: str = ""
+    turma: str = ""
     edited: bool = False
     deleted: bool = False
-    id: Optional[int] = None

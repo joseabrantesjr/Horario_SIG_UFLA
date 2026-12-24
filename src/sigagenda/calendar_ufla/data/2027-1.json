@@ -3,33 +3,13 @@
   "start": "2027-03-08",
   "end": "2027-07-10",
   "holidays": [
-    {
-      "date": "2027-03-26",
-      "name": "Sexta-feira Santa",
-      "type": "nacional"
-    },
-    {
-      "date": "2027-04-21",
-      "name": "Tiradentes",
-      "type": "nacional"
-    },
-    {
-      "date": "2027-05-01",
-      "name": "Dia do Trabalho",
-      "type": "nacional"
-    },
-    {
-      "date": "2027-05-27",
-      "name": "Corpus Christi",
-      "type": "ponto facultativo/feriado"
-    }
+    {"date": "2027-03-26", "name": "Sexta-feira Santa", "type": "nacional"},
+    {"date": "2027-04-21", "name": "Tiradentes", "type": "nacional"},
+    {"date": "2027-05-01", "name": "Dia do Trabalho", "type": "nacional"},
+    {"date": "2027-05-27", "name": "Corpus Christi", "type": "ponto facultativo/feriado"}
   ],
   "no_class_days": [
-    {
-      "date": "2027-05-19",
-      "name": "UFLA de Portas Abertas (sem aulas em Lavras)",
-      "scope": "Lavras"
-    }
+    {"date": "2027-05-19", "name": "UFLA de Portas Abertas (sem aulas em Lavras)", "scope": "Lavras"}
   ],
   "source_url": "https://prograd.ufla.br/calendario-cronograma",
   "source_version": "calendario_cronograma_graduacao_presencial_ufla_2027.pdf, Res. CEPE 189/2026",

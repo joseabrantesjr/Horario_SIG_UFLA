@@ -1,5 +1,6 @@
-"""Calendario letivo UFLA em JSON versionado (F4-E2). Fonte: PDFs oficiais da PROGRAD."""
+"""Calendario letivo UFLA em JSON versionado. Fonte: PDFs oficiais da PROGRAD."""
 from __future__ import annotations
+
 import json
 from datetime import date
 from pathlib import Path
@@ -15,7 +16,10 @@ class CalendarError(Exception):
 
 
 def _d(s: str) -> date:
-    return date.fromisoformat(s)
+    try:
+        return date.fromisoformat(s)
+    except ValueError as exc:
+        raise CalendarError(f"data inválida: {s}") from exc
 
 
 def parse_term(raw: dict) -> Term:

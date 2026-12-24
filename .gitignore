@@ -1,10 +1,6 @@
-.venv/
+.DS_Store
 __pycache__/
-*.db
-*.db.bak
-.env
-data.config
-dist/
-build/
+*.pyc
+.pytest_cache/
+.venv/
 *.egg-info/
-backups/
